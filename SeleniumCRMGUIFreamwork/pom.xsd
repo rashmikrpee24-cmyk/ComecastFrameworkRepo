@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:element name="dependency">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="groupId" type="xs:string" />
+				<xs:element name="dependencies" minOccurs="0" />
+				<xs:element name="artifactId" type="xs:string" />
+				<xs:element name="version" type="xs:string" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="dependenci" />
+	<xs:element name="dependencies" />
+	<xs:element name="project" />
+</xs:schema>
